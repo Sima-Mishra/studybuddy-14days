@@ -11,6 +11,17 @@ An AI agent is an AI that uses tools and takes steps to complete a goal. A chatb
 
 <img width="494" height="614" alt="image" src="https://github.com/user-attachments/assets/11792ae2-ffc5-4a17-8118-a566c8d42a9e" />
 
+## How LLMs work
+- An LLM predicts the next token (a word or part of a word), one at a time.
+- Training: pre-training on lots of text, then instruction tuning, then human feedback (RLHF).
+- Context window: how many tokens the model can handle at once.
+- Weakness: it can sound confident and still be wrong (hallucination).
+
+## Short history
+GPT-2 (2019), GPT-3 (2020), ChatGPT (2022), then many models.
+- Open-weight: Llama, Gemma, Mistral
+- Closed: GPT, Gemini, Claude
+
 ## Chatbot test
 - Same question twice:
   First chat - <img width="946" height="424" alt="image" src="https://github.com/user-attachments/assets/ea47a2c6-e6bc-4221-9b95-8e444ae1ec33" />
