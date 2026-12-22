@@ -12,4 +12,4 @@ I set up a virtual environment, got a Groq API key and called openai/gpt-oss-120
 - 1: used a similar batsman idea, but with bullet points and different wording
 - In one run each, the meaning stayed the same and only the style and wording changed.
 
-![My first LLM reply](<img width="1253" height="917" alt="image" src="https://github.com/user-attachments/assets/47d40abe-e50e-4e9f-bd1b-b43370e9db10" />)
+[My first LLM reply](<img width="1253" height="917" alt="image" src="https://github.com/user-attachments/assets/47d40abe-e50e-4e9f-bd1b-b43370e9db10" />)
