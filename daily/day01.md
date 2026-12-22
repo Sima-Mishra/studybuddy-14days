@@ -21,4 +21,4 @@ An AI agent is an AI that uses tools and takes steps to complete a goal. A chatb
 - Hallucination test:
   - I asked [question - Tell me three facts about the history of my school KV Sunjuwan jammu].
   - It said [answer - <img width="975" height="389" alt="image" src="https://github.com/user-attachments/assets/4d6a33c6-450f-4af1-aefe-1c3757c9a46c" />],
-  - but the truth is [correct fact - <img width="1686" height="349" alt="image" src="https://github.com/user-attachments/assets/2e5a4fad-cf6e-4365-b26f-6ba4d6b4e22e" />].
+  - but the truth is correct fact - <img width="1686" height="349" alt="image" src="https://github.com/user-attachments/assets/2e5a4fad-cf6e-4365-b26f-6ba4d6b4e22e" />.
